@@ -32,7 +32,3 @@ Not peer reviewed. A bounded prior-art search on 30 November 2026 found no earli
 
 - B. Deb and A. D. Sokal, [arXiv:2507.18959](https://arxiv.org/abs/2507.18959)
 - Z.-W. Sun, [arXiv:1502.03056](https://arxiv.org/abs/1502.03056) and [OEIS A286944](https://oeis.org/A286944)
-
-## Individual repositories
-
-[stirling-turning-point](https://github.com/josephreggy23-coder/stirling-turning-point) · [stirling-half-plane](https://github.com/josephreggy23-coder/stirling-half-plane) · [universal-sums](https://github.com/josephreggy23-coder/universal-sums) · [stirling-step-counterexample](https://github.com/josephreggy23-coder/stirling-step-counterexample)
