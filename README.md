@@ -1,6 +1,6 @@
 # leanconjectures
 
-Short notes on open conjectures, with exact checkers and Lean 4 proofs. Each result states what is proved, what is computed and what remains open. **No conjecture below is fully proved or disproved here.**
+Short notes on open conjectures, with exact checkers and Lean 4 proofs. Each result states what is proved, what is computed and what remains open. **Featured: [a counterexample to Conjecture 4 on Gonchar polynomials](https://github.com/josephreggy23-coder/gonchar-counterexample) (d = 14), fully proved in Lean 4.** Results 1 to 4 below do not fully prove or disprove a conjecture.
 
 | # | Result | Proof status | Lean |
 |---|---|---|---|
